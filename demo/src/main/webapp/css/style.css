@@ -1,0 +1,189 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    background:
+        linear-gradient(90deg,rgba(255,184,211,.16),rgba(255,238,246,.22)),
+        url("../assets/anhGauTruc.png.png");
+    background-size:cover;
+    background-position:center center;
+    background-repeat:no-repeat;
+    overflow:hidden;
+}
+
+.login-page{
+    width:100%;
+    min-height:100vh;
+    position:relative;
+}
+
+.login-card{
+    width:430px;
+    min-height:560px;
+    position:absolute;
+    top:50%;
+    right:16%;
+    transform:translateY(-50%);
+    padding:36px 38px 34px;
+    border-radius:32px;
+    background:rgba(255,255,255,.84);
+    border:2px solid rgba(239,123,168,.9);
+    box-shadow:
+        0 26px 70px rgba(223,80,138,.20),
+        inset 0 0 24px rgba(255,255,255,.84);
+    backdrop-filter:blur(14px);
+}
+
+.avatar-wrap{
+    width:105px;
+    height:105px;
+    margin:0 auto 22px;
+    border-radius:50%;
+    overflow:hidden;
+    box-shadow:0 14px 30px rgba(234,86,146,.20);
+}
+
+.avatar-wrap img{
+    width:100%;
+    height:100%;
+    display:block;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.login-title{
+    text-align:center;
+    color:#e95291;
+    font-size:32px;
+    font-weight:800;
+    margin-bottom:22px;
+}
+
+.heart-line{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:24px;
+    color:#f06ea7;
+    font-size:18px;
+}
+
+.heart-line::before,
+.heart-line::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:rgba(239,123,168,.62);
+}
+
+.error-message{
+    margin-bottom:18px;
+    padding:12px;
+    border-radius:12px;
+    background:#ffe5eb;
+    color:#d6285c;
+    text-align:center;
+    font-weight:bold;
+}
+
+.form-group{
+    position:relative;
+    margin-bottom:18px;
+}
+
+.field-icon{
+    width:22px;
+    height:22px;
+    position:absolute;
+    left:22px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#e95291;
+}
+
+.form-group input{
+    width:100%;
+    height:58px;
+    padding-left:62px;
+    padding-right:20px;
+    border-radius:15px;
+    border:2px solid #f3a6c5;
+    font-size:16px;
+    outline:none;
+    transition:.25s;
+}
+
+.form-group input:focus{
+    border-color:#ea5b99;
+    box-shadow:0 0 0 5px rgba(234,91,153,.12);
+}
+
+.options{
+    display:flex;
+    align-items:center;
+    margin:4px 0 24px;
+}
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+}
+
+.login-btn{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#ee7aad,#e84d8d);
+    color:#fff;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+}
+
+.admin-note{
+    margin-top:20px;
+    text-align:center;
+    color:#666;
+    font-size:14px;
+}
+
+@media(max-width:1050px){
+
+    body{
+        overflow:auto;
+    }
+
+    .login-page{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        padding:30px;
+    }
+
+    .login-card{
+        position:static;
+        transform:none;
+        width:100%;
+        max-width:420px;
+    }
+
+}

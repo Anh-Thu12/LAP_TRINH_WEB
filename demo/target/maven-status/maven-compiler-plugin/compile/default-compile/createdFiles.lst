@@ -1,0 +1,12 @@
+com\example\dao\ProductDAO.class
+com\example\controller\LoginServlet.class
+com\example\model\Product.class
+com\example\controller\ProductServlet.class
+com\example\util\DBConnection.class
+com\example\util\HashUtil.class
+com\example\controller\DeleteProductServlet.class
+com\example\controller\LogoutServlet.class
+com\example\controller\UpdateProductServlet.class
+com\example\dao\UserDAO.class
+com\example\controller\AddProductServlet.class
+com\example\model\User.class
